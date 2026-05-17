@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="expense">Expense</string>
+    <string name="income">Income</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="note_optional">Note (Optional)</string>
+    <string name="save_transaction">Save Transaction</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="search_hint">Search by category, note or amount...</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="filter">Filter</string>
+    <string name="pdf">PDF</string>
+    <string name="total_balance">Total Balance</string>
+</resources>
